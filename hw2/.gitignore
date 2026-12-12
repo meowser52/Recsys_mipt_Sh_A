@@ -1,0 +1,14 @@
+# data, caches, model weights and logs are never committed
+/data
+logs/
+*.parquet
+*.npy
+*.npz
+*.pt
+*.ubj
+*.xgb
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.ruff_cache/

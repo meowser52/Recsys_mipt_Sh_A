@@ -1,0 +1,21 @@
+evaluation,rule,users,target_likes
+"аттрактивность, обучение: G1, H -> A",population,37856,436000
+"аттрактивность, обучение: G1, H -> A",excluded: no target like,34,0
+"аттрактивность, обучение: G1, H -> A",excluded: no known like,0,0
+"аттрактивность, обучение: G1, H -> A",evaluated,37822,436000
+"ранкер, обучение: G2, H+V -> A",population,38054,434835
+"ранкер, обучение: G2, H+V -> A",excluded: no target like,30,0
+"ранкер, обучение: G2, H+V -> A",excluded: no known like,0,0
+"ранкер, обучение: G2, H+V -> A",evaluated,38024,434835
+"подбор и проверка ранкера: G1, H+A -> V",population,37856,435947
+"подбор и проверка ранкера: G1, H+A -> V",excluded: no target like,28,0
+"подбор и проверка ранкера: G1, H+A -> V",excluded: no known like,0,0
+"подбор и проверка ранкера: G1, H+A -> V",evaluated,37828,435947
+"части 3-4: G2, H+A -> V",population,38054,434614
+"части 3-4: G2, H+A -> V",excluded: no target like,30,0
+"части 3-4: G2, H+A -> V",excluded: no known like,0,0
+"части 3-4: G2, H+A -> V",evaluated,38024,434614
+"финальная таблица: все, train -> test",population,75910,1157843
+"финальная таблица: все, train -> test",excluded: no target like,440,0
+"финальная таблица: все, train -> test",excluded: no known like,4,4
+"финальная таблица: все, train -> test",evaluated,75466,1157839
