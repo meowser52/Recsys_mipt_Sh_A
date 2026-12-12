@@ -31,7 +31,6 @@ logs/
 .DS_Store
 .idea/
 .vscode/
-.claude/
 
 # quick smoke-test runs of the notebook
 results_smoke/
